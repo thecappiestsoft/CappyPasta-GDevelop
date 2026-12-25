@@ -1,4 +1,4 @@
-/* KapiPasta - GDevelop: silnik zdarzeń, wyrażeń i sceny.
+/* CappyPasta - GDevelop: silnik zdarzeń, wyrażeń i sceny.
    Zdarzenie = warunki (lewa kolumna) + akcje (prawa) + podzdarzenia.
    Warunki wybierają („pickują”) instancje obiektów, a akcje działają tylko na wybranych — jak w GDevelop. */
 (function (root) {

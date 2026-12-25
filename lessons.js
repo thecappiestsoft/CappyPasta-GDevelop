@@ -1,4 +1,4 @@
-/* KapiPasta - GDevelop: lekcje.
+/* CappyPasta - GDevelop: lekcje.
    Każda lekcja: scena (obiekty, instancje, zmienne, własne zachowania), stan startowy ucznia,
    rozwiązanie wzorcowe i test, który uruchamia grę i sprawdza ZACHOWANIE, a nie treść zdarzeń. */
 (function (root) {
