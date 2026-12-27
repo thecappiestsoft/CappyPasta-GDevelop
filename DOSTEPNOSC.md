@@ -18,6 +18,7 @@ Błędy WCAG w axe przed i po poprawkach: 146 → 0. Liczone łącznie na wszyst
 - [x] Zakładki przełącza się strzałkami, aktywna jest jednym przystankiem Tab (2.1.1, 4.1.2)
 - [x] Wynik testu, komunikaty i nowa lekcja są ogłaszane (4.1.3)
 - [x] „Ogranicz animacje” w Ustawieniach (2.2.2)
+- [x] Kroje pisma są w repozytorium (`fonts/`, licencja OFL), strona nie łączy się z Google Fonts
 
 ## Do zrobienia
 
@@ -26,7 +27,6 @@ Błędy WCAG w axe przed i po poprawkach: 146 → 0. Liczone łącznie na wszyst
 ## Znane ograniczenia
 
 - Podgląd gry jest rysunkiem na płótnie. Czytnik dostaje komunikaty, wynik testu i stan, ale nie opis każdej klatki.
-- Kroje pisma są pobierane z Google Fonts, tak jak wcześniej. Bez sieci działają kroje systemowe.
 
 ## Zgłaszanie problemów
 
