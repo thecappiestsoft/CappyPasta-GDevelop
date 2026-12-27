@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CappyPasta - GDevelop</title>
+<meta name="cappy-a11y" content="v1">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2064%2064%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22gdg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237a5cff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%233d1fc4%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22url%28%23gdg%29%22%2F%3E%3Cpath%20d%3D%22M5%2025C5%2045%2017%2057%2035%2057C46%2057%2053%2053%2058%2047H48.5C45%2050%2040.5%2051.2%2035%2051.2C21%2051.2%2011%2041%2011%2027V25Z%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M58%2014.5L55.5%208.5H30Q19%208.5%2014.5%2017.5L20%2019.5Q23%2014.5%2030%2014.5Z%22%20fill%3D%22%23fff%22%2F%3E%3Cellipse%20cx%3D%2220%22%20cy%3D%2220.5%22%20rx%3D%223.6%22%20ry%3D%223%22%20fill%3D%22%236c3f1d%22%2F%3E%3Cellipse%20cx%3D%2242%22%20cy%3D%2220.5%22%20rx%3D%223.6%22%20ry%3D%223%22%20fill%3D%22%236c3f1d%22%2F%3E%3Crect%20x%3D%2215%22%20y%3D%2218.5%22%20width%3D%2232%22%20height%3D%2228%22%20rx%3D%2211%22%20fill%3D%22%23b07240%22%2F%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2228%22%20r%3D%224.4%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2238%22%20cy%3D%2228%22%20r%3D%224.4%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2224.8%22%20cy%3D%2228.8%22%20r%3D%222.2%22%20fill%3D%22%232b2540%22%2F%3E%3Ccircle%20cx%3D%2237.2%22%20cy%3D%2228.8%22%20r%3D%222.2%22%20fill%3D%22%232b2540%22%2F%3E%3Cpath%20d%3D%22M19%2035H52.5L50.5%2041.5Q49%2045%2045%2045H23Q19%2045%2019%2040.5Z%22%20fill%3D%22%237b4823%22%2F%3E%3Cellipse%20cx%3D%2227%22%20cy%3D%2239%22%20rx%3D%221.8%22%20ry%3D%221.2%22%20fill%3D%22%232a1609%22%2F%3E%3Cellipse%20cx%3D%2235%22%20cy%3D%2239%22%20rx%3D%221.8%22%20ry%3D%221.2%22%20fill%3D%22%232a1609%22%2F%3E%3C%2Fsvg%3E">
 <meta name="claude:search" content="CappyPasta - GDevelop: przeglądarkowy kurs GDevelop po polsku w układzie edytora GDevelop: 40 lekcji w 13 działach, arkusz zdarzeń z warunkami i akcjami, podzdarzenia, pętle, własne zachowania zamiast rozszerzeń z internetu oraz prototypy gatunków: platformówka z checkpointem, bullet hell, bullet heaven, dungeon crawler i soulslike 3D z zapisem gry. Uczeń układa zdarzenia, uruchamia podgląd z kapibarą, a test sprawdza zachowanie gry.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -285,8 +286,12 @@ dialog.priv .row{display:flex;gap:8px;justify-content:flex-end;margin-top:12px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
+<link rel="stylesheet" href="cappy-a11y.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Przejdź do treści</a>
+<div id="a11y-polite" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+<div id="a11y-alert" class="sr-only" role="alert"></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="logo" viewBox="0 0 64 64"><defs><linearGradient id="gdg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a5cff"/><stop offset="1" stop-color="#3d1fc4"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#gdg)"/><path d="M5 25C5 45 17 57 35 57C46 57 53 53 58 47H48.5C45 50 40.5 51.2 35 51.2C21 51.2 11 41 11 27V25Z" fill="#fff"/><path d="M58 14.5L55.5 8.5H30Q19 8.5 14.5 17.5L20 19.5Q23 14.5 30 14.5Z" fill="#fff"/><ellipse cx="20" cy="20.5" rx="3.6" ry="3" fill="#6c3f1d"/><ellipse cx="42" cy="20.5" rx="3.6" ry="3" fill="#6c3f1d"/><rect x="15" y="18.5" width="32" height="28" rx="11" fill="#b07240"/><circle cx="24" cy="28" r="4.4" fill="#fff"/><circle cx="38" cy="28" r="4.4" fill="#fff"/><circle cx="24.8" cy="28.8" r="2.2" fill="#2b2540"/><circle cx="37.2" cy="28.8" r="2.2" fill="#2b2540"/><path d="M19 35H52.5L50.5 41.5Q49 45 45 45H23Q19 45 19 40.5Z" fill="#7b4823"/><ellipse cx="27" cy="39" rx="1.8" ry="1.2" fill="#2a1609"/><ellipse cx="35" cy="39" rx="1.8" ry="1.2" fill="#2a1609"/></symbol>
 </svg>
@@ -1095,5 +1100,6 @@ function start(hot) {
 window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
 }
 </script>
+<script src="cappy-a11y.js"></script>
 </body>
 </html>
