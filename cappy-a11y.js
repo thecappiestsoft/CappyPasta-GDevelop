@@ -21,7 +21,7 @@ function announce(text, urgent = false) {
 'use strict';
 const $$ = (q, r = document) => [...r.querySelectorAll(q)], set = (e, k, v) => { if (v === null) { if (e.hasAttribute(k)) e.removeAttribute(k); } else if (e.getAttribute(k) !== String(v)) e.setAttribute(k, v); };
 const FOC = 'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), summary, [tabindex="0"]';
-const app = document.title.split(' · ')[0];
+const app = document.title.split(' · ')[0].split(' – ')[0];
 
 /* ---------- opisy i role ---------- */
 let scT = 0;
